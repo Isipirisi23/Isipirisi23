@@ -52,15 +52,10 @@
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Isipirisi23&show_icons=true&hide_border=true&count_private=true&bg_color=fff0f6&title_color=e0457b&icon_color=f06595&text_color=8a2850" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Isipirisi23&layout=compact&hide_border=true&bg_color=fff0f6&title_color=e0457b&text_color=8a2850" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Isipirisi23&hide_border=true&background=FFF0F6&ring=E0457B&fire=F06595&currStreakNum=8A2850&sideNums=8A2850&currStreakLabel=E0457B&sideLabels=E0457B&dates=C9799A&stroke=F7C6DA" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Isipirisi23&hide_border=true&area=true&bg_color=fff0f6&color=8a2850&line=e0457b&point=f06595&area_color=ffb3d1" />
 </p>
 
 ### 🐈 Proyectos destacados · Featured projects
